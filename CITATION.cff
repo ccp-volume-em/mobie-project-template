@@ -1,0 +1,14 @@
+# Lets GitHub show "Cite this repository". The populate-project skill fills
+# this in. Cite the paper (preferred-citation) and this resource.
+cff-version: 1.2.0
+message: "If you use this resource, please cite it as below."
+title: "Project name: a MoBIE project"
+abstract: "One or two sentences on what the data shows."
+type: dataset
+authors:
+  - family-names: "Surname"
+    given-names: "Given"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+    affiliation: "Institute"
+license: CC-BY-4.0
+repository-code: "https://github.com/OWNER/REPO"

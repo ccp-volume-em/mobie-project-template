@@ -1,0 +1,30 @@
+# Runs checks on each commit after `pre-commit install`: no commits straight
+# to main, no image data or large files, valid JSON, and the MoBIE checks.
+# Dependabot doesn't update these versions: run `pre-commit autoupdate`.
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-json
+      - id: check-merge-conflict
+      - id: check-yaml
+      - id: check-case-conflict # MoBIE paths are case sensitive on GitHub
+      - id: detect-private-key
+      - id: end-of-file-fixer
+        exclude: \.tsv$
+      - id: mixed-line-ending
+        args: [--fix=lf]
+      - id: no-commit-to-branch # main and master
+  - repo: local
+    hooks:
+      - id: no-data-files
+        name: no image data or large files
+        entry: python .github/tools/check_repository_files.py
+        language: python
+      - id: check-mobie-project
+        name: MoBIE project is valid (offline checks)
+        entry: python tools/check_project.py --quiet
+        language: python
+        additional_dependencies: ["jsonschema>=4.18"]
+        pass_filenames: false
+        files: ^data/

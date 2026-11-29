@@ -1,0 +1,24 @@
+# Image data lives in public remote OME-Zarr stores, never in git.
+# MoBIE reads only the metadata (JSON) and tables (TSV) from this repository.
+*.ome.zarr/
+*.zarr/
+*.n5/
+*.n5
+*.h5
+*.hdf5
+*.tif
+*.tiff
+*.mrc
+*.zip
+
+# Local-only settings and caches
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+tmp*
