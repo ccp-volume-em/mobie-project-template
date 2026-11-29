@@ -1,4 +1,4 @@
 # For tools/check_project.py (schema validation) and the tests of the tools.
-jsonschema>=4.18
-pytest>=8
-pre-commit>=4
+jsonschema>=4.26.0
+pytest>=9.2.0
+pre-commit>=4.7.0
