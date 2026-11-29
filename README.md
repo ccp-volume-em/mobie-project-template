@@ -8,7 +8,7 @@
 > skill fills it in and removes this note.
 <!-- template-about:end -->
 
-[![Check MoBIE project](https://github.com/OWNER/REPO/actions/workflows/check-project.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/check-project.yml)
+[![Check MoBIE project](../../actions/workflows/check-project.yml/badge.svg)](../../actions/workflows/check-project.yml)
 
 # Project name
 
