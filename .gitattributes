@@ -1,0 +1,8 @@
+# MoBIE reads these files straight from GitHub on every platform, so store
+# them with Unix line endings: a Windows checkout must not turn them into CRLF.
+*.json text eol=lf
+*.tsv  text eol=lf
+*.csv  text eol=lf
+*.md   text eol=lf
+*.py   text eol=lf
+*.yml  text eol=lf
